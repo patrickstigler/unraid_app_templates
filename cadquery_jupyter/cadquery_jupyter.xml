@@ -15,7 +15,7 @@ With CadQuery Jupyter you can design / code your models in the browser. View, an
   <Category>Productivity: Tools: Other: Network:Web Network:Other</Category>
   <WebUI>http://[IP]:[PORT:8888]/</WebUI>
   <TemplateURL/>
-  <Icon>https://res.cloudinary.com/canonical/image/fetch/f_auto,q_auto,fl_sanitize,w_120,h_120/https:/dashboard.snapcraft.io/site_media/appmedia/2020/05/logo.png</Icon>
+  <Icon>https://raw.githubusercontent.com/patrickstigler/unraid_app_templates/main/images/shared-logo-icon.png</Icon>
   <ExtraParams/>
   <PostArgs/>
   <CPUset/>

@@ -16,7 +16,7 @@ Just click on the three dots (menu) in the upper right corner and add your print
   <Category>Productivity: Other: Network:Web Network:Management Network:Other</Category>
   <WebUI>http://[IP]:[PORT:8741]/</WebUI>
   <TemplateURL>https://raw.githubusercontent.com/patrickstigler/unraid_app_templates/master/fluidd/fluidd.xml</TemplateURL>
-  <Icon>https://docs.fluidd.xyz/favicon.ico</Icon>
+  <Icon>https://raw.githubusercontent.com/patrickstigler/unraid_app_templates/main/images/fluidd-icon.ico</Icon>
   <ExtraParams/>
   <PostArgs/>
   <CPUset/>

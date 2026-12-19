@@ -17,7 +17,7 @@ curl -X POST --data-binary "@./examples/test.py"  [unraidIP]:5097</Overview>
   <Category>Productivity: Tools: Other: Network:Other</Category>
   <WebUI>http://[IP]:[PORT:5097]</WebUI>
   <TemplateURL/>
-  <Icon>https://res.cloudinary.com/canonical/image/fetch/f_auto,q_auto,fl_sanitize,w_120,h_120/https:/dashboard.snapcraft.io/site_media/appmedia/2020/05/logo.png</Icon>
+  <Icon>https://raw.githubusercontent.com/patrickstigler/unraid_app_templates/main/images/shared-logo-icon.png</Icon>
   <ExtraParams/>
   <PostArgs/>
   <CPUset/>
