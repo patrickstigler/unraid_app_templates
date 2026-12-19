@@ -18,7 +18,7 @@ You can connect with your own VNC client at 5901 or use the webclient at 6901</O
   <Category>GameServers: Productivity: MediaApp:Video MediaServer:Video</Category>
   <WebUI>http://[IP]:[PORT:6901]/</WebUI>
   <TemplateURL>https://raw.githubusercontent.com/patrickstigler/unraid_app_templates/master/obs-ndi/obs-ndi.xml</TemplateURL>
-  <Icon>https://obsproject.com/assets/images/new_icon_small-r.png</Icon>
+  <Icon>https://raw.githubusercontent.com/patrickstigler/unraid_app_templates/main/images/obs-ndi-icon.png</Icon>
   <ExtraParams>--runtime=nvidia</ExtraParams>
   <PostArgs/>
   <CPUset/>

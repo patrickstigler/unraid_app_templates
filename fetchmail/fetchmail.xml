@@ -28,7 +28,7 @@ poll imap.gmail.com with proto IMAP&#xD;
   <Category>Productivity: Other: Network:Other</Category>
   <WebUI/>
   <TemplateURL/>
-  <Icon>https://www.fetchmail.info/bighand.png</Icon>
+  <Icon>https://raw.githubusercontent.com/patrickstigler/unraid_app_templates/main/images/fetchmail-icon.png</Icon>
   <ExtraParams/>
   <PostArgs/>
   <CPUset/>
